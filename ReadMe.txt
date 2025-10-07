@@ -1,4 +1,4 @@
-Offline Chat Reply Recommendation System
+###Offline Chat Reply Recommendation System
 
 Tools required:
 - Jupyter Notebook
@@ -14,4 +14,5 @@ Files:
 To Run:
 1. Open ChatRec_Model.ipynb
 2. Run all cells sequentially.
+
 4. Model generates replies for given chat context.
